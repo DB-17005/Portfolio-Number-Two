@@ -1,0 +1,128 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+body{
+  background-color:  rgba(0, 0, 0, 0.87);
+}
+.bar img {
+  width: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+
+}
+.logo{
+  margin-left: 1em;
+ 
+}
+.bar{
+  display: flex;
+  width: 90%;
+  background-color: rgba(0, 0, 0, 0.5) ;
+  margin: 1rem;
+  justify-content: space-between;
+  justify-self: center;
+  height: 82px;
+  border-radius: 1em;
+}
+ul{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  
+}
+ul a{
+  color: white;
+  
+}
+.nav{
+  align-self: center;
+  justify-self: right;
+  margin-right: 1em;
+}
+.bar img{
+  transition: 0.5s ease;
+}
+.bar img:hover{
+  transform: scale(1.1);
+ 
+}
+ul a:hover{
+  color: blue;
+}
+ul li{
+  transition: 0.5s ease;
+}
+ul li:hover{
+  transform: scale(1.1);
+}
+.container1{
+  margin-top: 80px;
+  width: 90%;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.profile img{
+  width: 350px;
+ 
+  border-radius: 1rem;
+}
+.profile{
+  border-top: 3px solid rgba(13, 180, 221, 0.692);
+
+  border-radius: 1rem;
+  margin-left: 1em;
+  margin-bottom: 0;
+}
+.description{
+  margin-top: 5px;
+  max-width: 25ch ;
+  
+}
+.experiences{
+  color: rgb(255, 255, 255);
+}
+.job p{
+  color: rgba(13, 180, 221, 0.692);
+}
+.buttons{
+display: flex;
+ width: 90%;
+ margin: 1em;
+ justify-self: center;
+ gap: 40px;
+ text-decoration: none;
+}
+#projects{
+  width: 100px;
+  height: 30px;
+  border-radius: 1em;
+  
+}
+#contact{
+  width: 100px;
+  height: 30px;
+  background-color:rgba(13, 180, 221, 0.692); 
+  border-radius: 1em;
+  
+}
+#contact a{
+  color: white;
+}
+#projects a{
+  color: rgb(0, 0, 0);
+}
+.buttons button:hover{
+  transform: scale(1.1);
+  transition: 0.3s ease;
+}
+.buttons #projects:active{
+  background-color: rgba(13, 180, 221, 0.692);
+}
+.buttons #contact:active{
+  background-color: black;
+}
